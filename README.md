@@ -1,129 +1,106 @@
-## 👨‍🎓 About Me
-<p align="left">
-  🎓 I'm a 3rd-year Electronic and Telecommunication Engineering student at the University of Moratuwa, Sri Lanka.<br>
-  🎯 <b>Focus:</b> Intelligent Robotics • Perception (CV) • IoT/Edge Systems.<br>
-  🧭 <b>Domains:</b> Robotics • Machine Learning • Computer Vision • Embedded Systems • IoT.
-</p>
+<a href="https://ravindu-kuruppuarachchi.github.io">
+  <img src="assets/banner.png" width="100%" alt="Ravindu Kuruppuarachchi. Robotics, computer vision and machine learning.">
+</a>
 
+<br>
 
-<h2 align="center">📊 GitHub Analytics</h2>
-<div align="center">
-  <img width="49%" src="https://github-readme-stats-gules-two-98.vercel.app/api?username=Ravindu-Kuruppuarachchi&show=reviews,prs_merged,prs_merged_percentage&show_icons=true&theme=radical&bg_color=001F3F&title_color=FF6B6B&icon_color=FF6B6B&text_color=C9D1D9&border_color=30363D&border_radius=10&hide_border=false&cache_seconds=0" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats-gules-two-98.vercel.app/api/top-langs/?username=Ravindu-Kuruppuarachchi&layout=compact&size_weight=0.5&count_weight=0.5&theme=radical&bg_color=001F3F&title_color=FF6B6B&text_color=C9D1D9&border_color=30363D&border_radius=10&langs_count=10&hide_border=false&card_width=445&cache_seconds=0" alt="Top Languages"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ravindu-Kuruppuarachchi&theme=radical&background=001F3F&stroke=30363D&ring=FF6B6B&fire=FF6B6B&currStreakLabel=FF6B6B&sideNums=C9D1D9&currStreakNum=C9D1D9&dates=8B949E&sideLabels=C9D1D9&border_radius=10" alt="GitHub Streak"/>
-</div>
-  
-</div>
+I’m a final year Electronic and Telecommunication Engineering student at the University of Moratuwa, Sri Lanka. I build systems that help robots understand the world around them and act in it.
 
+**[Portfolio](https://ravindu-kuruppuarachchi.github.io)** &nbsp;·&nbsp; **[CV](https://ravindu-kuruppuarachchi.github.io/Ravindu_Kuruppuarachchi_CV.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/ravindu-rashmika)** &nbsp;·&nbsp; **[Medium](https://medium.com/@ravindukrashmika)** &nbsp;·&nbsp; **[Email](mailto:ravindukrashmika@gmail.com)**
 
----
+## Current research
 
-<h2 align="center">🛠️ Technologies & Tools</h2>
+### [Scene Graph-Based Navigation with Dynamic Sensing](https://ravindu-kuruppuarachchi.github.io/projects/scene-graph-navigation/)
 
-<table align="center" width="100%">
-  <tr align="center">
-    <td width="33%" valign="top">
-      <div style="border: 1px solid #444; border-radius: 8px; padding: 15px; margin: 5px; min-height: 120px;">
-        <p align="center"><b>🤖 Robotics & Embedded</b></p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/PlatformIO-FF7F00?style=for-the-badge&logo=PlatformIO&logoColor=white" alt="PlatformIO"/>
-          <img src="https://img.shields.io/badge/Gazebo-FF7F00?style=for-the-badge&logo=gazebo&logoColor=white" alt="Gazebo"/>
-          <br>
-          <img src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ROS&logoColor=white" alt="ROS"/>
-          <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=Raspberry%20Pi&logoColor=white" alt="Raspberry Pi"/>
-          <br>
-          <img src="https://img.shields.io/badge/STM32CubeIDE-00669C?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32CubeIDE"/>
-          <img src="https://img.shields.io/static/v1?style=for-the-badge&message=LTspice&color=0052CC&logo=linear-technology&logoColor=FFFFFF&label=" alt="LTspice"/>
-        </p>
-      </div>
+A four-legged robot builds a 3D graph of the objects around it from a single colour camera, keeps that graph current as the room changes, and uses it to follow plain commands. This is my final year research project, in a team of four.
+
+<a href="https://ravindu-kuruppuarachchi.github.io/projects/scene-graph-navigation/">
+  <img src="assets/robot-demo.gif" width="100%" alt="A simulated Unitree Go2 robot follows the command “go to the stool”. Left: the view from its camera. Right: a map with the planned and actual paths.">
+</a>
+
+<sub>The command is “go to the stool”. Unitree Go2 in Isaac Sim, sped up.</sub>
+
+`ROS 2` `Isaac Sim` `PyTorch` `DROID-SLAM` `Depth Anything V3` `Mask2Former` &nbsp; [Code](https://github.com/Scene-Graph-Navigation-Dynamic-Sensing/Scene-Graph-Navigation-with-Dynamic-Sensing)
+
+## Selected projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ravindu-kuruppuarachchi.github.io/projects/autonomous-mobile-robot/"><img src="assets/mobile-robot.jpg" width="100%" alt="A low, angular mobile robot with blue lights underneath"></a>
+      <h3>Autonomous Mobile Robot</h3>
+      <p>An indoor robot that maps its surroundings with a LiDAR, plans a path and drives itself. In a team of ten, I built the web interface and an ICP scan-alignment implementation.</p>
+      <p><sub>C++, React, TypeScript, MQTT, Jetson Nano</sub></p>
+      <p><a href="https://ravindu-kuruppuarachchi.github.io/projects/autonomous-mobile-robot/">Details</a> · <a href="https://github.com/Ravindu-Kuruppuarachchi/AMR-ICP_Algorithm">ICP code</a> · <a href="https://github.com/AMR-Vanguard">Team</a></p>
     </td>
-    <td width="33%" valign="top">
-      <div style="border: 1px solid #444; border-radius: 8px; padding: 15px; margin: 5px; min-height: 120px;">
-        <p align="center"><b>🧠 AI, Vision & Automation</b></p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" alt="TensorFlow"/>
-          <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" alt="PyTorch"/>
-          <br>
-          <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-          <br>
-          <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-          <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-        </p>
-      </div>
-    </td>
-    <td width="33%" valign="top">
-      <div style="border: 1px solid #444; border-radius: 8px; padding: 15px; margin: 5px; min-height: 120px;">
-        <p align="center"><b>💻 Languages & Dev Tools</b></p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"/>
-          <img src="https://img.shields.io/badge/c-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-          <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-          <br>
-          <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-          <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#"/>
-          <br>
-          <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
-          <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-        </p>
-      </div>
+    <td width="50%" valign="top">
+      <a href="https://ravindu-kuruppuarachchi.github.io/projects/parameter-efficient-finetuning/"><img src="assets/fine-tuning.jpg" width="100%" alt="Bar chart: tool-calling tasks completed rose from 46% to 88% after LoRA fine-tuning"></a>
+      <h3>Parameter-Efficient Fine-Tuning</h3>
+      <p>Taught a 0.5B language model to call tools with LoRA, raising completed tasks from 46% to 88%. The joint study also tests whether DoRA’s claims hold for vision-language models.</p>
+      <p><sub>PyTorch, Transformers, PEFT, LoRA, DoRA</sub></p>
+      <p><a href="https://ravindu-kuruppuarachchi.github.io/projects/parameter-efficient-finetuning/">Details</a> · <a href="https://github.com/Ravindu-Kuruppuarachchi/parameter-efficient-finetuning">Code</a></p>
     </td>
   </tr>
-  
-  <tr align="center">
-    <td width="33%" valign="top">
-      <div style="border: 1px solid #444; border-radius: 8px; padding: 15px; margin: 5px; min-height: 120px;">
-        <p align="center"><b>☁️ Embeded & IoT </b></p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino"/>
-          <img src="https://img.shields.io/static/v1?style=for-the-badge&message=Proteus&color=0066CC&logo=proteus&logoColor=FFFFFF&label=" alt="Proteus"/
-          <br>
-          <br>
-          <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT"/>
-          <img src="https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=node-red&logoColor=white" alt="Node-RED"/>
-          <br>
-          <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
-          <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-        </p>
-      </div>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ravindu-kuruppuarachchi.github.io/projects/aircraft-tracking/"><img src="assets/aircraft-tracking.jpg" width="100%" alt="3D plot of an aircraft’s path, the radar measurements and the filter’s estimate"></a>
+      <h3>3D Aircraft Tracking</h3>
+      <p>An extended Kalman filter that estimates an aircraft’s position and velocity from radar. It cuts position error by 54–78% in simulation and keeps tracking through a radar outage.</p>
+      <p><sub>MATLAB, state estimation</sub></p>
+      <p><a href="https://ravindu-kuruppuarachchi.github.io/projects/aircraft-tracking/">Details</a> · <a href="https://github.com/Ravindu-Kuruppuarachchi/Three-Dimensional-Aircraft-Tracking-with-EKF">Code</a></p>
     </td>
-    <td width="33%" valign="top">
-      <div style="border: 1px solid #444; border-radius: 8px; padding: 15px; margin: 5px; min-height: 120px;">
-        <p align="center"><b>🎛️ FPGA & Verification</b></p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Quartus%20Prime-003472?style=for-the-badge&logo=intel&logoColor=white" alt="Quartus Prime"/>
-          <br>
-          <img src="https://img.shields.io/badge/Verilog%20HDL-1E90FF?style=for-the-badge" alt="Verilog HDL"/>
-        </p>
-      </div>
+    <td width="50%" valign="top">
+      <a href="https://ravindu-kuruppuarachchi.github.io/projects/yaskawa-gp7/"><img src="assets/robot-arm.jpg" width="100%" alt="A simulated blue and white robot arm beside a small cube and a red box"></a>
+      <h3>Yaskawa GP7 Robot Arm</h3>
+      <p>A pick-and-place simulation of an industrial arm, with numerical inverse kinematics and a trapezoidal motion profile. The gripper holds the cube by friction alone.</p>
+      <p><sub>ROS 2, Gazebo, Python, Robotics Toolbox</sub></p>
+      <p><a href="https://ravindu-kuruppuarachchi.github.io/projects/yaskawa-gp7/">Details</a> · <a href="https://github.com/Ravindu-Kuruppuarachchi/YASKAWA-GP7-Robot-Arm-Implementation">Code</a></p>
     </td>
-    <td width="33%" valign="top">
-      <div style="border: 1px solid #444; border-radius: 8px; padding: 15px; margin: 5px; min-height: 120px;">
-        <p align="center"><b>📐 EDA & CAD</b></p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Altium%20Designer-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white" alt="Altium Designer"/>
-          <br>
-          <img src="https://img.shields.io/badge/SolidWorks-DA1F05?style=for-the-badge&logo=solidworks&logoColor=white" alt="SolidWorks"/>
-        </p>
-      </div>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ravindu-kuruppuarachchi.github.io/projects/composed-image-retrieval/"><img src="assets/image-retrieval.jpg" width="100%" alt="StyleNStay, a demo web shop showing a row of shirts"></a>
+      <h3>Composed Image Retrieval</h3>
+      <p>Pick a shirt, type “make it sleeveless”, and get matching products. A zero-shot retrieval model behind a demo web shop.</p>
+      <p><sub>PyTorch, BLIP, CLIP, TransAgg, Flask</sub></p>
+      <p><a href="https://ravindu-kuruppuarachchi.github.io/projects/composed-image-retrieval/">Details</a> · <a href="https://github.com/Ravindu-Kuruppuarachchi/Zero-shot-CIR-EN3160-project">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ravindu-kuruppuarachchi.github.io/projects/micromouse/"><img src="assets/micromouse.jpg" width="100%" alt="Render of the green Micromouse circuit board with sensors around its front edge"></a>
+      <h3>Micromouse</h3>
+      <p>A maze-solving robot on a circuit board I designed, with six infrared sensors to detect walls. It finds the shortest path with flood fill.</p>
+      <p><sub>STM32, C, Altium, SolidWorks</sub></p>
+      <p><a href="https://ravindu-kuruppuarachchi.github.io/projects/micromouse/">Details</a> · <a href="https://github.com/Ravindu-Kuruppuarachchi/Micromouse">Code</a></p>
     </td>
   </tr>
 </table>
 
----
+**[See all 20 projects on my portfolio →](https://ravindu-kuruppuarachchi.github.io/#projects)**
 
-<h2 align="center">🔗 Connect With Me</h2>
-<p align="center">
-  <a href="https://linkedin.com/in/ravindu-rashmika" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" />
-  </a>
-  <a href="mailto:ravindukrashmika@gmail.com">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Gmail" width="40" />
-  </a>
-  <a href="https://medium.com/@ravindukrashmika" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/medium.svg" alt="Medium" width="40" />
-  </a>
-</p>
+## Experience
 
-<p align="center">
-  © 2025 Ravindu Kuruppuarachchi
-</p>
+**Software Engineering Intern**, Information Systems Associates (Air Arabia), Colombo<br>
+<sub>December 2025 to May 2026</sub>
+
+- Led the development of the AWR Analyzer, a multi-agent system that finds the root cause of Oracle database slowdowns, using LangGraph and an MCP tool server.
+- Gave the agents a searchable memory of past diagnoses, and cut token use with prompt caching and routing between models.
+- Packaged it with Docker and deployed it to Oracle Kubernetes Engine using Helm.
+
+## Technical skills
+
+| | |
+|:--|:--|
+| **Languages** | Python, C++, C, C#, Java, SQL, MATLAB, Verilog, JavaScript |
+| **Robotics** | ROS 2, Isaac Sim, Gazebo, Webots, DROID-SLAM, ICP, EKF |
+| **Vision and learning** | PyTorch, TensorFlow, Hugging Face, OpenCV, YOLO, Mask2Former, SAM, CLIP |
+| **Language models** | LangGraph, LangChain, MCP, RAG, Qdrant, Langfuse |
+| **Hardware** | STM32, Jetson, Raspberry Pi, LiDAR, Altium, SolidWorks, Proteus |
+| **DevOps and cloud** | Docker, Kubernetes, Helm, Jenkins, GitHub Actions, Terraform, Ansible, Oracle Cloud |
+
+## Awards
+
+- **First place**, Algothan’24, SLIIT
+- **Fourth place**, Brainstorm, IEEE EMBS, University of Moratuwa
+- **Sixth place**, SPARK Challenge, University of Moratuwa
+- **Finalist**, IESL RoboGames
+- **Finalist**, SLIOT, University of Moratuwa
