@@ -1,5 +1,5 @@
 <a href="https://ravindu-kuruppuarachchi.github.io">
-  <img src="assets/banner.png" width="100%" alt="Ravindu Kuruppuarachchi. Robotics, computer vision and machine learning.">
+  <img src="assets/header.png" width="100%" alt="Ravindu Kuruppuarachchi">
 </a>
 
 <br>
